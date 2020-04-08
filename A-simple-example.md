@@ -14,4 +14,5 @@ To begin, let's take a look at a simple example that draws two intersecting rect
 ```
 
 This example looks like this:
+
 [[https://github.com/viachpaliy/cairo-gobject/blob/master/images/cairo_ex1.png|alt=octocat]]
