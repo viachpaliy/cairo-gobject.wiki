@@ -31,3 +31,8 @@ app=CairoApp.new
 app.show_all
 ```
 
+The template creates *Gtk::Window* into which installed *Gtk::DrawingArea* widget.
+We will be doing our drawing operations on the *DrawingArea* widget. 
+We do all drawing in a *drawfun* method that is a handler for the "*draw*" signal. 
+We create the cairo context object from the Gdk::Window of the window.
+(Method *Gtk::Window.window* returns the Gdk::Window of the window).
