@@ -4,15 +4,25 @@ Now let's look at paths. A path is a list of points, connected by segments of li
 3.Once the path has been created, you can stroke or fill the path to render it.
 
 Here are the functions used to perform these steps:
+
 **Cairo::Context.new_path()**
+
   Creates a new path. Once created, future drawing commands are directed into the path and used to build the path up.
+
 ### Path methods
+
   Methods to set different paths for objects.
+
 **Cairo::Context.close_path()**
+
   Adds a straight line to the path, going to the start of the current sub-path.
+
 **Cairo::Context.stroke()**
+
   Draws the shape by stroking its outline.
+
 **Cairo::Context.fill()**
+
   Draws a solid shape by filling the path's content area.
 
 The first step to create a path is to call the *new_path()*. Internally, paths are stored as a list of sub-paths (lines, arcs, etc) which together form a shape. Every time this method is called, the list is reset and we can start drawing new shapes.
